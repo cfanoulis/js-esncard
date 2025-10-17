@@ -1,7 +1,7 @@
 {
 	"name": "esncard",
 	"type": "module",
-	"version": "0.0.0",
+	"version": "0.0.1",
 	"description": "API wrapper for Erasmus Student Network's ESNcard verification service",
 	"author": "Charalampos Fanoulis <yo@fanoulis.dev>",
 	"license": "MIT",
