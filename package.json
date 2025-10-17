@@ -1,4 +1,31 @@
 {
-  "name": "esncard",
-  "packageManager": "yarn@4.9.2"
+	"name": "esncard",
+	"type": "module",
+	"version": "0.0.0",
+	"description": "API wrapper for Erasmus Student Network's ESNcard verification service",
+	"author": "Charalampos Fanoulis <yo@fanoulis.dev>",
+	"license": "MIT",
+	"scripts": {
+		"build": "tsc"
+	},
+	"keywords": [
+		"esn",
+		"esncard"
+	],
+	"homepage": "https://github.com/cfanoulis/js-esncard",
+	"bugs": {
+		"url": "https://github.com/cfanoulis/js-esncard/issues"
+	},
+	"types": "./dist/index.d.ts",
+	"main": "./dist/index.js",
+	"packageManager": "yarn@4.9.2",
+	"devDependencies": {
+		"@types/node": "^24.8.1",
+		"typescript": "^5.9.3"
+	},
+	"files": [
+		"./dist/**",
+		"LICENCE",
+		"README.md"
+	]
 }
